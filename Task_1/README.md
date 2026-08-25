@@ -66,7 +66,7 @@ The environment used for this task was:
 First, I cloned the Gitea repository to my local system.
 
 ```bash
-git clone <https://github.com/go-gitea/gitea.git>
+git clone https://github.com/go-gitea/gitea.git
 ```
 
 Then I moved into the project directory:
@@ -225,7 +225,7 @@ The application was started using the appropriate development/build command.
 After starting the application, Gitea was accessible through the local web interface.
 
 ```text
-http://localhost:<3000>
+http://localhost:3000
 ```
 
 ---
@@ -304,7 +304,7 @@ whoami
 I then made sure that the Gitea files and directories were owned by the appropriate non-root user:
 
 ```bash
-sudo chown -R <username>:<username> /path/to/gitea
+sudo chown -R <abhi>:<abhi> /path/to/gitea
 ```
 
 After correcting the ownership and running Gitea under the appropriate user, the application started successfully.
@@ -357,13 +357,13 @@ git commit -m "Complete Gitea Task 1 setup"
 Added my GitHub repository as the remote:
 
 ```bash
-git remote add origin <https://github.com/Abhishek08337/PearlThoughts-Internship.git>
+git remote add origin https://github.com/Abhishek08337/PearlThoughts-Internship.git
 ```
 
 Pushed the changes:
 
 ```bash
-git push -u origin <main>
+git push -u origin main
 ```
 
 ---
